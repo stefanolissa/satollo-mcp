@@ -2,8 +2,8 @@
 Contributors: satollo
 Tags: ai,mcp,abilities,ai agent
 Requires at least: 6.9
-Tested up to: 6.9
-Stable tag: 1.0.1
+Tested up to: 7.0
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -77,6 +77,10 @@ Abilities are registered an implemented by plugins and themes: check carefully w
 And be aware that permission checks are up to the single ability.
 
 == Changelog ==
+
+= 1.0.2 =
+
+* Checked with WP 7.0
 
 = 1.0.1 =
 
